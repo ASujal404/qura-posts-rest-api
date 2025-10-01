@@ -220,7 +220,7 @@ const mongoose = require('mongoose');
 ## 👨‍💻 Author
 
 **Sujal Belkhode**
-- GitHub: [@yourusername](https://github.com/ASujal404)
+- GitHub: github.com/ASujal404
 - Email: sujalbelkhode30@gmail.com
 
 ## 🎉 Acknowledgments
