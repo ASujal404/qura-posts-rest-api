@@ -91,61 +91,6 @@ node index.js
 # The server will start on port 1000
 ```
 
-## 🎯 Usage
-
-### Starting the Application
-1. Open terminal in the project directory
-2. Run `node index.js`
-3. Open browser and navigate to `http://localhost:1000/posts`
-
-### Creating a New Post
-1. Click "Create New Post" button
-2. Enter your username
-3. Write your post content
-4. Click "Publish Post"
-
-### Managing Posts
-- **View Details**: Click "View Details" on any post
-- **Edit Post**: Click "Edit Post" to modify content
-- **Delete Post**: Click "Delete" to remove a post
-
-## 🔗 API Endpoints
-
-### Complete REST API Documentation
-
-| Method | Endpoint | Description | Request Body | Response |
-|--------|----------|-------------|--------------|----------|
-| `GET` | `/posts` | Get all posts | None | HTML page with all posts |
-| `GET` | `/posts/new` | Show create form | None | HTML form for new post |
-| `POST` | `/posts` | Create new post | `username`, `content` | Redirect to `/posts` |
-| `GET` | `/posts/:id` | Get single post | None | HTML page with post details |
-| `GET` | `/posts/:id/edit` | Show edit form | None | HTML form with post data |
-| `PATCH` | `/posts/:id` | Update post | `content` | Redirect to `/posts` |
-| `DELETE` | `/posts/:id` | Delete post | None | Redirect to `/posts` |
-
-### Example API Usage
-
-#### Creating a Post
-```javascript
-// POST /posts
-// Content-Type: application/x-www-form-urlencoded
-
-username=john_doe&content=Hello%20World!
-```
-
-#### Updating a Post
-```javascript
-// PATCH /posts/:id
-// Content-Type: application/x-www-form-urlencoded
-
-content=Updated%20content%20here
-```
-
-### Error Handling
-- **404 Not Found**: When post ID doesn't exist
-- **400 Bad Request**: When required fields are missing
-- **500 Internal Error**: For server-side errors
-
 ## 📁 Project Structure
 
 ```
@@ -224,7 +169,6 @@ const port = 1000;  // Change port here if needed
   username: "string",
   content: "string"
 }
-```
 
 ### Environment Variables (Optional)
 ```bash
@@ -239,22 +183,6 @@ NODE_ENV=development
 node index.js
 ```
 
-### Production Deployment
-1. **Heroku**:
-   ```bash
-   heroku create your-app-name
-   git push heroku main
-   ```
-
-2. **Vercel**:
-   ```bash
-   vercel --prod
-   ```
-
-3. **Railway**:
-   ```bash
-   railway deploy
-   ```
 
 ## 🧪 Testing
 
@@ -266,18 +194,6 @@ node index.js
 - [ ] Delete post
 - [ ] Test responsive design
 - [ ] Test error handling
-
-### API Testing with Postman
-```json
-{
-  "method": "POST",
-  "url": "http://localhost:1000/posts",
-  "headers": {
-    "Content-Type": "application/x-www-form-urlencoded"
-  },
-  "body": "username=testuser&content=Test post content"
-}
-```
 
 ## 🔧 Customization
 
@@ -301,23 +217,11 @@ const mongoose = require('mongoose');
 // Add your database connection and models
 ```
 
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
-## 📝 License
-
-This project is licensed under the ISC License - see the [LICENSE](LICENSE) file for details.
-
 ## 👨‍💻 Author
 
 **Sujal Belkhode**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Email: your.email@example.com
+- GitHub: [@yourusername](https://github.com/ASujal404)
+- Email: sujalbelkhode30@gmail.com
 
 ## 🎉 Acknowledgments
 
@@ -326,33 +230,5 @@ This project is licensed under the ISC License - see the [LICENSE](LICENSE) file
 - UUID library for unique identifiers
 - Method-Override for REST API support
 
-## 📞 Support
-
-If you have any questions or need help, please:
-1. Check the documentation above
-2. Look through existing issues
-3. Create a new issue with detailed description
-
----
-
-## 🚀 Quick Start Summary
-
-```bash
-# 1. Navigate to project
-cd c:\Users\Sujal\Documents\web\REST
-
-# 2. Install dependencies
-npm install
-
-# 3. Start server
-node index.js
-
-# 4. Open browser
-http://localhost:1000/posts
-```
-
-**Enjoy your beautiful Qura Posts social platform! 🎉**
-
----
-
+  
 *Made with ❤️ by Sujal Belkhode | REST API & Modern UI Design*
