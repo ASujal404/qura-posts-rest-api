@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Post - Qura</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>✏️ Edit Your Post</h2>
+        
+        <div class="post-info">
+            <p><strong>Post ID:</strong> <%= post.id %></p>
+            <p><strong>Author:</strong> @<%= post.username %></p>
+        </div>
+        
+        <form method="post" action="/posts/<%=post.id%>?_method=PATCH">
+            <textarea name="content" rows="8" placeholder="Edit your thoughts..." required><%= post.content %></textarea>
+            <button type="submit" class="btn-create">Update Post</button>
+        </form>
+        
+        <div class="actions" style="justify-content: center; margin-top: 20px;">
+            <a href="/posts/<%=post.id%>" class="btn-primary">← Back to Post</a>
+            <a href="/posts" class="btn-primary">← All Posts</a>
+        </div>
+    </div>
+</body>
+</html>

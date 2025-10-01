@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create New Post - Qura</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>✨ Create New Post</h2>
+        
+        <form action="/posts" method="post">
+            <input name="username" placeholder="👤 Enter your username" required/>
+            <textarea name="content" placeholder="💭 Share your thoughts..." rows="6" required></textarea>
+            <button type="submit" class="btn-create">Publish Post</button>
+        </form>
+        
+        <a href="/posts" class="btn-primary" style="margin-top: 20px;">← Back to Posts</a>
+    </div>
+</body>
+</html>

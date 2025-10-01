@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qura Posts - Social Platform</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🌟 Qura Posts</h1>
+        
+        <% for(post of posts) { %>
+            <div class="post">
+                <h3 class="user">@<%= post.username %></h3>
+                <div class="content"><%= post.content %></div>
+                
+                <div class="actions">
+                    <a href="/posts/<%=post.id%>" class="btn-primary">View Details</a>
+                    <a href="/posts/<%=post.id%>/edit" class="btn-edit">Edit Post</a>
+                    <form method="post" action="/posts/<%=post.id%>?_method=DELETE" style="display: inline;">
+                        <button type="submit" class="btn-delete">Delete</button>
+                    </form>
+                </div>
+            </div>
+        <% } %>
+
+        <a href="/posts/new" class="btn-create">Create New Post</a>
+    </div>
+</body>
+</html>

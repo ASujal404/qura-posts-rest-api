@@ -1,0 +1,46 @@
+{
+  "name": "qura-posts-rest-api",
+  "version": "1.0.0",
+  "description": "A modern, full-featured social media platform built with Node.js, Express.js, and EJS templating engine. Create, read, update, and delete posts with a beautiful, responsive user interface.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "ejs",
+    "rest-api",
+    "social-media",
+    "crud",
+    "web-application",
+    "responsive-design"
+  ],
+  "author": {
+    "name": "Sujal Belkhode",
+    "email": "sujal@example.com"
+  },
+  "license": "ISC",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "method-override": "^3.0.0",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/qura-posts-rest-api.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/qura-posts-rest-api/issues"
+  },
+  "homepage": "https://github.com/yourusername/qura-posts-rest-api#readme"
+}

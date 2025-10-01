@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Details - Qura</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>📖 Post Details</h2>
+        
+        <div class="post-info">
+            <p><strong>Post ID:</strong> <%= post.id %></p>
+        </div>
+        
+        <div class="post">
+            <h3 class="user">@<%= post.username %></h3>
+            <div class="content"><%= post.content %></div>
+            
+            <div class="actions">
+                <a href="/posts/<%=post.id%>/edit" class="btn-edit">Edit Post</a>
+                <form method="post" action="/posts/<%=post.id%>?_method=DELETE" style="display: inline;">
+                    <button type="submit" class="btn-delete">Delete Post</button>
+                </form>
+            </div>
+        </div>
+        
+        <a href="/posts" class="btn-primary" style="margin-top: 20px;">← Back to All Posts</a>
+    </div>
+</body>
+</html>
